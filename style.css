@@ -1,0 +1,636 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    margin: 0;
+    padding: 0;
+}
+
+header,
+section #Home {
+    background-image: url(photos/27fe38ad22019393f400aa4a00445061_w200.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+    padding: 0;
+    min-height: 550px;
+    height: 70vh;
+
+}
+
+#intro {
+    background-color: #4c4c4c;
+    min-height: 300px;
+    height: auto;
+    padding: 40px 20px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header p {
+    color: #fff;
+    padding: 20px;
+    width: 100%;
+    max-width: 900px;
+    box-sizing: border-box;
+    text-align: center;
+    margin: 0 auto;
+
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    font-size: clamp(1rem, 2vw, 1.125rem);
+    line-height: 1.6;
+    overflow-wrap: break-word;
+}
+
+header h1 {
+    text-align: center;
+    padding: 30px 20px;
+    color: gold;
+    
+    min-height: 50px;
+    width: 100%;
+    margin: 0;
+
+}
+
+#Home img {
+    border-radius: 50%;
+    border: 3px solid hsl(0, 0%, 25%);
+    width: clamp(120px, 30vw, 200px);
+    max-width: 60vw;
+    aspect-ratio: 1;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    margin: 50px auto;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+nav,
+.nav ul {
+    list-style-type: none;
+    background-color: hsl(0, 0%, 5%);
+    padding: 0;
+    margin: 0;
+    overflow: hidden;
+}
+
+.nav a {
+    color: gold;
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    text-align: center;
+    font-size: 15px;
+}
+
+nav,
+.nav :hover {
+    color: hsl(51, 100%, 85%);
+}
+
+.nav li {
+    float: left;
+}
+
+header p {
+    color: #fff;
+    padding: 40px 20px;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    margin: 80px 0 0;
+
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    font-size: 1em;
+    line-height: 1.6;
+}
+
+
+
+main {
+    margin: 0;
+    padding: 0;
+}
+
+article {
+    background-color: #ffd700;
+    min-height: 150px;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 0;
+    padding: 50px 20px;
+}
+
+.About {
+    background-color: hsl(0, 0%, 90%);
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 400px));
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    min-height: 450px;
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+
+.container {
+    min-height: 250px;
+    width: 100%;
+    max-width: 400px;
+    background: hsl(0, 0%, 80%);
+    margin: 0;
+    padding: 24px;
+    text-align: center;
+    border: 2px solid #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 16px;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
+    box-sizing: border-box;
+    font-size: clamp(1rem, 1.5vw, 1.125rem);
+    line-height: 1.6;
+    letter-spacing: 0.01em;
+    text-wrap: pretty;
+    grid-row: 1;
+    justify-self: end;
+}
+
+.container:nth-child(3) {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    justify-self: center;
+}
+
+#trivia{
+    background-color: #f5f0d2;
+    background: #f5f0d2;
+    height: 150px;
+    width: auto;
+    text-align: center;
+}
+
+#trivia {
+    padding-top: 50px;
+}
+
+#Skills {
+    background: #f4ebaf;
+    padding: 70px 24px 80px;
+}
+
+#Skills h2 {
+    background: transparent;
+    color: #1f1f1f;
+    margin: 0 0 36px;
+    text-align: center;
+    font-size: clamp(2rem, 4vw, 3rem);
+    letter-spacing: 0.02em;
+}
+
+#Skills p {
+    background: transparent;
+    color: #2b2b2b;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    margin: 0;
+}
+
+#Skills li {
+    background: transparent;
+    color: #2b2b2b;
+    min-height: 32px;
+    padding: 7px 0;
+    line-height: 1.45;
+}
+
+#Skills ul {
+    list-style: none;
+    margin: 16px 0 0;
+    padding: 0;
+}
+
+.skils {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.mill {
+    border: 1px solid rgba(31, 31, 31, 0.55);
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.5);
+    box-shadow: 0 10px 24px rgba(67, 56, 18, 0.12);
+    flex: 1;
+    margin: 0;
+    padding: 26px 28px;
+}
+
+.mill h3 {
+    margin: 0 0 10px;
+    color: #1f1f1f;
+    font-size: 1.35rem;
+}
+
+@media (max-width: 700px) {
+    #Skills {
+        padding: 55px 18px 60px;
+    }
+
+    .skils {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .mill {
+        padding: 22px;
+    }
+}
+
+#Tips {
+    background: #fffacd;
+    color: #000000;
+    height: 550px;
+    padding-top: 100px;
+    text-align: center;
+}
+
+#Tips h2 {
+    margin: 0 0 15px;
+    text-align: center;
+    color: #000000;
+}
+
+#Tips ul {
+    list-style-position: inside;
+    margin: 0;
+    padding: 0;
+}
+
+#Tips li {
+    margin-bottom: 12px;
+    line-height: 1.6;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    color: #000000;
+}
+
+#Projects {
+    min-height: 500px;
+    background: #ffd700;
+    box-sizing: border-box;
+    padding: 75px clamp(16px, 5vw, 60px);
+}
+
+#Projects h2 {
+    margin: 0 0 28px;
+    text-align: center;
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+}
+
+#business,
+#personal {
+    background: #ffffff;
+    border: 2px solid #000000;
+    border-radius: 16px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    float: left;
+    width: calc(50% - 16px);
+    min-height: 220px;
+    margin: 0 8px;
+    padding: clamp(20px, 3vw, 32px);
+    box-shadow: 6px 6px 0 #000000;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#business h3,
+#personal h3 {
+    margin: 0 0 12px;
+    font-size: clamp(1.25rem, 2vw, 1.6rem);
+}
+
+#business p,
+#personal p {
+    margin: 0;
+    font-size: clamp(1rem, 1.5vw, 1.15rem);
+    line-height: 1.7;
+}
+
+#business:hover,
+#personal:hover {
+    transform: translateY(-4px);
+    box-shadow: 9px 9px 0 #000000;
+}
+
+#Projects::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+@media (max-width: 700px) {
+    #Projects {
+        min-height: 0;
+        padding: 55px 16px 60px;
+    }
+
+    #Projects h2 {
+        margin-bottom: 22px;
+    }
+
+    #business,
+    #personal {
+        float: none;
+        width: 100%;
+        min-height: 0;
+        margin: 0 0 20px;
+        padding: 22px;
+        box-shadow: 5px 5px 0 #000000;
+    }
+
+    #business:hover,
+    #personal:hover {
+        transform: none;
+        box-shadow: 5px 5px 0 #000000;
+    }
+}
+
+
+footer {
+    background: #000000;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+footer #Contacts {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+footer #Contacts h2 {
+    color: white;
+    margin-bottom: 12px;
+}
+
+footer #Contacts p {
+    color: gold;
+    margin: 8px 0;
+    line-height: 1.5;
+}
+
+footer #Contacts a {
+    text-decoration: none;
+    color: hsl(51, 100%, 75%);
+}
+
+footer #Contacts a:hover,
+footer #Contacts a:focus {
+    color: hsl(52, 100%, 90%);
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 26px;
+        padding: 22px 12px;
+    }
+
+    img {
+        display: block;
+        max-width: 60vw;
+        height: auto;
+        margin: 30px auto;
+    }
+
+    .nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav li {
+        float: none;
+    }
+
+    .nav a {
+        padding: 10px 12px;
+    }
+
+    header p {
+        min-height: 180px;
+        margin-top: 30px;
+        padding: 50px 16px 30px;
+    }
+
+    article {
+        min-height: 100px;
+        padding: 35px 16px;
+    }
+
+    .About {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        padding: 24px 16px;
+    }
+
+    .container,
+    .container:nth-child(1),
+    .container:nth-child(2),
+    .container:nth-child(3) {
+        max-width: 100%;
+        width: 100%;
+        min-height: 180px;
+        grid-column: 1;
+        grid-row: auto;
+        justify-self: stretch;
+        margin: 0;
+    }
+}
+
+/* Global overlap and layout fixes */
+html,
+body {
+    width: 100%;
+    min-width: 0;
+    overflow-x: hidden;
+}
+
+header,
+main,
+section,
+article,
+footer,
+#intro,
+.About,
+#Skills,
+#Tips,
+#Projects {
+    position: relative;
+    clear: both;
+}
+
+nav,
+.nav ul {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+}
+
+#Home,
+header {
+    height: auto;
+    min-height: 550px;
+}
+
+#Home {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 20px 40px;
+}
+
+#Home img {
+    flex: 0 0 auto;
+    margin: 30px auto 20px;
+}
+
+header h1 {
+    position: relative;
+    height: auto;
+    min-height: 0;
+}
+
+header p {
+    position: relative;
+    width: 100%;
+    max-width: 900px;
+    min-height: 0;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+#intro {
+    height: auto;
+    min-height: 300px;
+}
+
+.About {
+    height: auto;
+}
+
+.container {
+    height: auto;
+}
+
+#trivia {
+    height: auto;
+    min-height: 150px;
+    padding: 50px 20px;
+}
+
+#Skills,
+#Tips,
+#Projects {
+    height: auto;
+}
+
+#Tips {
+    min-height: 550px;
+    padding: 100px 20px 60px;
+}
+
+#Skills ul,
+#Tips ul {
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#Projects {
+    display: flow-root;
+}
+
+footer {
+    width: 100%;
+}
+
+@media (max-width: 700px) {
+    #Home,
+    header {
+        min-height: 500px;
+    }
+
+    #Home {
+        padding: 0 16px 30px;
+    }
+
+    #Home img {
+        width: 150px;
+        max-width: 50vw;
+        margin: 20px auto;
+    }
+
+    header h1 {
+        padding: 20px 12px;
+    }
+
+    header p,
+    header p:last-child {
+        min-height: 0;
+        margin: 0 auto;
+        padding: 20px 16px;
+    }
+
+    #intro {
+        min-height: 0;
+        padding: 30px 16px;
+    }
+
+    #trivia {
+        min-height: 0;
+        padding: 40px 16px;
+    }
+
+    #Tips {
+        min-height: 0;
+        padding: 60px 16px;
+    }
+
+    #Projects {
+        display: block;
+    }
+
+    #Skills,
+    #Projects,
+    #Tips,
+    .About {
+        height: auto;
+    }
+}
+
